@@ -19,3 +19,8 @@ http://localhost:8000
 
 ```
 
+## Project Structure
+
+1. File Controller: Logic for Formatting CSV
+2. api.php: API endpoint
+3. welcome.tsx: Basic Frontend
